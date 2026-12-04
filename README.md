@@ -1,6 +1,6 @@
 # Sana Sharif â€” Academic Website
 
-Source for the live site: https://z4tptkfr7t-afk.github.io/SANA-SHARIF/
+Source for the live site: https://sana-sharif.github.io/SANA-SHARIF/
 
 PhD Candidate, Electrical and Computer Engineering, Lakehead University (Barrie, Ontario, Canada).
 Research: 6G wireless networks, semantic communication, UAV-assisted IoT, and wireless resource optimization.
